@@ -1,0 +1,27 @@
+{
+    "name": "hasdata/php-scraper",
+    "description": "Production-ready PHP web scraping examples: session management, async scraping, anti-bot bypass, and more",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "guzzlehttp/guzzle": "^7.4.5",
+        "symfony/dom-crawler": "^6.0|^7.0",
+        "symfony/css-selector": "^6.0|^7.0"
+    },
+    "require-dev": {
+        "symfony/panther": "^2.0",
+        "dbrekelmans/bdi": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HasData\\PhpScraping\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php -l **/*.php"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
