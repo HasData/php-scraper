@@ -4,11 +4,11 @@
 
 # PHP Web Scraping Examples (2026)
 
-[![HasData_banner](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping)
+[![HasData_banner](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
 
 Production-ready PHP web scraping examples covering **session management**, **async scraping**, **anti-bot bypass**, and **data storage**. Each script is self-contained and ready to run.
 
-Companion repository to: **[Modern PHP Web Scraping in 2026: Complete Technical Guide](https://hasdata.com/blog/web-scraping-with-php?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping)**
+Companion repository to: **[Modern PHP Web Scraping in 2026: Complete Technical Guide](https://hasdata.com/blog/web-scraping-with-php?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)**
 
 ## Table of Contents
 
@@ -245,7 +245,7 @@ php 06-hasdata-api/hasdata_examples.php
 ]
 ```
 
-Get your API key: [hasdata.com](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping)
+Get your API key: [hasdata.com](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
 
 ## Key Techniques
 
@@ -304,12 +304,12 @@ These examples are for **educational purposes only**.
 - Don't overload target servers
 - Some sites prohibit automated access
 
-For legal context: [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping)
+For legal context: [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
 
 
 ## 📎 More Resources
 
-* **Full Guide**: [Modern PHP Web Scraping in 2026](https://hasdata.com/blog/web-scraping-with-php?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping)
-* **HasData API**: [Web Scraping API](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping)
+* **Full Guide**: [Modern PHP Web Scraping in 2026](https://hasdata.com/blog/web-scraping-with-php?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
+* **HasData API**: [Web Scraping API](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
 * **Discord Community**: [Join HasData](https://discord.com/invite/kckPcEdGWs)
 * **Star this repo if helpful** ⭐
