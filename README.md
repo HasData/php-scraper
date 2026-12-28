@@ -4,6 +4,10 @@
 
 # PHP Web Scraping Examples (2026)
 
+To get pages without running browsers and proxies yourself, use the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=php-scraper) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=php-scraper) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=php-scraper)
+
 [![HasData_banner](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
 
 Production-ready PHP web scraping examples covering **session management**, **async scraping**, **anti-bot bypass**, and **data storage**. Each script is self-contained and ready to run.
