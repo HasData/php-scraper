@@ -143,8 +143,8 @@ foreach ($formats as $format) {
             ]
         ]);
         
-        $result = json_decode($response->getBody(), true);
-        $content = $result['content'] ?? '';
+        // html, markdown, and text return the raw document; json returns metadata without a content field
+        $content = (string) $response->getBody();
         
         echo "✓ {$format}: " . strlen($content) . " bytes\n";
         

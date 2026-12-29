@@ -3,7 +3,7 @@
 /**
  * DOM Parsing with XPath
  * 
- * Extracts product data from electronics catalog using XPath.
+ * Extracts product data from a book catalog using XPath.
  * XPath is 585% faster than CSS selectors in Symfony DomCrawler.
  */
 
@@ -12,41 +12,41 @@ require __DIR__ . '/../vendor/autoload.php';
 use Symfony\Component\DomCrawler\Crawler;
 
 echo "Fetching product catalog...\n";
-$html = file_get_contents('https://electronics.nop-templates.com/laptops');
+$html = file_get_contents('https://books.toscrape.com/catalogue/page-1.html');
 $crawler = new Crawler($html);
 
 echo "Extracting products...\n";
-$products = $crawler->filterXPath('//div[@class="product-item"]')->each(function (Crawler $node) {
-    // Title (with safety check)
-    $titleNode = $node->filterXPath('.//h2[@class="product-title"]/a');
-    $title = $titleNode->count() ? $titleNode->text() : 'N/A';
+$products = $crawler->filterXPath('//article[@class="product_pod"]')->each(function (Crawler $node) {
+    // Title (with safety check). The link text is cut short, the title attribute is complete
+    $titleNode = $node->filterXPath('.//h3/a');
+    $title = $titleNode->count() ? $titleNode->attr('title') : 'N/A';
     
-    // Description (optional field)
-    $description = $node->filterXPath('.//div[@class="description"]');
-    $descText = $description->count() ? trim($description->text()) : 'N/A';
+    // Availability (optional field)
+    $availability = $node->filterXPath('.//p[@class="instock availability"]');
+    $availabilityText = $availability->count() ? trim($availability->text()) : 'N/A';
     
     // Current price
-    $priceNode = $node->filterXPath('.//span[@class="price actual-price"]');
+    $priceNode = $node->filterXPath('.//p[@class="price_color"]');
     $actualPrice = $priceNode->count() ? $priceNode->text() : '0';
     
-    // Old price (only on sale items)
-    $oldPrice = $node->filterXPath('.//span[@class="price old-price"]');
-    $oldPriceText = $oldPrice->count() ? $oldPrice->text() : null;
+    // Star rating (the class reads "star-rating Three")
+    $ratingNode = $node->filterXPath('.//p[contains(@class, "star-rating")]');
+    $rating = $ratingNode->count() ? trim(str_replace('star-rating', '', $ratingNode->attr('class'))) : null;
     
     // Product URL
     $url = $titleNode->count() ? $titleNode->attr('href') : null;
     
     // Image
-    $imageNode = $node->filterXPath('.//div[@class="picture"]//img');
+    $imageNode = $node->filterXPath('.//div[@class="image_container"]//img');
     $image = $imageNode->count() ? $imageNode->attr('src') : null;
     
     return [
         'title' => $title,
-        'description' => $descText,
+        'availability' => $availabilityText,
         'price' => $actualPrice,
-        'old_price' => $oldPriceText,
-        'url' => $url ? 'https://electronics.nop-templates.com' . $url : null,
-        'image' => $image,
+        'rating' => $rating,
+        'url' => $url ? 'https://books.toscrape.com/catalogue/' . $url : null,
+        'image' => $image ? 'https://books.toscrape.com/' . ltrim($image, './') : null,
     ];
 });
 
@@ -55,11 +55,11 @@ echo "\n" . count($products) . " products found:\n\n";
 foreach ($products as $i => $product) {
     echo ($i + 1) . ". {$product['title']}\n";
     echo "   Price: {$product['price']}";
-    if ($product['old_price']) {
-        echo " (was {$product['old_price']})";
+    if ($product['rating']) {
+        echo " (rating: {$product['rating']})";
     }
     echo "\n";
-    echo "   Description: {$product['description']}\n";
+    echo "   Availability: {$product['availability']}\n";
     echo "   URL: {$product['url']}\n";
     echo str_repeat('-', 80) . "\n";
 }

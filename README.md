@@ -148,12 +148,12 @@ php 02-dom-parsing/extract_products_xpath.php
 
 **Sample output:**
 ```
-6 products found:
+20 products found:
 
-1. Acer 5750
-   Price: $1,400.00 (was $1,600.00)
-   Description: Acer Aspire 5750
-   URL: https://electronics.nop-templates.com/acer-5750
+1. A Light in the Attic
+   Price: £51.77 (rating: Three)
+   Availability: In stock
+   URL: https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html
 ```
 
 ### 3. Async Scraping
@@ -315,5 +315,5 @@ For legal context: [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scra
 
 * **Full Guide**: [Modern PHP Web Scraping in 2026](https://hasdata.com/blog/web-scraping-with-php?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
 * **HasData API**: [Web Scraping API](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)
-* **Discord Community**: [Join HasData](https://discord.com/invite/kckPcEdGWs)
+* **Discord Community**: [Join HasData](https://hasdata.com/join-discord)
 * **Star this repo if helpful** ⭐

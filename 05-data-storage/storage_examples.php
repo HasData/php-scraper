@@ -15,24 +15,24 @@ require __DIR__ . '/../vendor/autoload.php';
 // Sample product data
 $products = [
     [
-        'title' => 'Acer Aspire 5750',
-        'price' => 1400.00,
-        'old_price' => 1600.00,
-        'url' => 'https://electronics.nop-templates.com/acer-5750',
-        'scraped_at' => date('Y-m-d H:i:s')
-    ],
-    [
-        'title' => 'Dell Inspiron N5110',
-        'price' => 1800.00,
-        'old_price' => 2000.00,
-        'url' => 'https://electronics.nop-templates.com/dell-inspiron-n5110',
-        'scraped_at' => date('Y-m-d H:i:s')
-    ],
-    [
-        'title' => 'HP Pavilion G6',
-        'price' => 1950.00,
+        'title' => 'A Light in the Attic',
+        'price' => 51.77,
         'old_price' => null,
-        'url' => 'https://electronics.nop-templates.com/hp-pavilion-g6',
+        'url' => 'https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html',
+        'scraped_at' => date('Y-m-d H:i:s')
+    ],
+    [
+        'title' => 'Tipping the Velvet',
+        'price' => 53.74,
+        'old_price' => null,
+        'url' => 'https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html',
+        'scraped_at' => date('Y-m-d H:i:s')
+    ],
+    [
+        'title' => 'Soumission',
+        'price' => 50.10,
+        'old_price' => null,
+        'url' => 'https://books.toscrape.com/catalogue/soumission_998/index.html',
         'scraped_at' => date('Y-m-d H:i:s')
     ]
 ];

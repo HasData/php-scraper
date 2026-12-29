@@ -20,16 +20,16 @@ $client = new Client([
 ]);
 
 $urls = [
-    'https://electronics.nop-templates.com/laptops',
-    'https://electronics.nop-templates.com/desktops',
-    'https://electronics.nop-templates.com/monitors',
-    'https://electronics.nop-templates.com/tablets',
-    'https://electronics.nop-templates.com/notebooks',
-    'https://electronics.nop-templates.com/accessories-2',
-    'https://electronics.nop-templates.com/cell-phones',
-    'https://electronics.nop-templates.com/cameras-photo',
-    'https://electronics.nop-templates.com/others',
-    'https://electronics.nop-templates.com/software'
+    'https://books.toscrape.com/catalogue/category/books/travel_2/index.html',
+    'https://books.toscrape.com/catalogue/category/books/mystery_3/index.html',
+    'https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html',
+    'https://books.toscrape.com/catalogue/category/books/sequential-art_5/index.html',
+    'https://books.toscrape.com/catalogue/category/books/classics_6/index.html',
+    'https://books.toscrape.com/catalogue/category/books/philosophy_7/index.html',
+    'https://books.toscrape.com/catalogue/category/books/romance_8/index.html',
+    'https://books.toscrape.com/catalogue/category/books/womens-fiction_9/index.html',
+    'https://books.toscrape.com/catalogue/category/books/fiction_10/index.html',
+    'https://books.toscrape.com/catalogue/category/books/childrens_11/index.html'
 ];
 
 $requests = function ($urls) {
@@ -51,7 +51,7 @@ $pool = new Pool($client, $requests($urls), [
         
         // Parse products
         $crawler = new Crawler($html);
-        $count = $crawler->filterXPath('//div[@class="product-item"]')->count();
+        $count = $crawler->filterXPath('//article[@class="product_pod"]')->count();
         
         $products[$urls[$index]] = $count;
         $processedCount++;

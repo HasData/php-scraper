@@ -157,9 +157,9 @@ $client = new Client([
 $limiter = new RateLimiter(2000); // 2 seconds per domain
 
 $urls = [
-    'https://electronics.nop-templates.com/laptops',
-    'https://electronics.nop-templates.com/desktops',
-    'https://electronics.nop-templates.com/monitors'
+    'https://books.toscrape.com/catalogue/category/books/travel_2/index.html',
+    'https://books.toscrape.com/catalogue/category/books/mystery_3/index.html',
+    'https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html'
 ];
 
 echo "Scraping with rate limiting and header rotation...\n\n";
