@@ -10,6 +10,10 @@ Production-ready PHP web scraping examples covering **session management**, **as
 
 Companion repository to: **[Modern PHP Web Scraping in 2026: Complete Technical Guide](https://hasdata.com/blog/web-scraping-with-php?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme)**
 
+Example 6 sends a URL to the [HasData Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme-link) from PHP and reads the response.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme-link) · [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=php-scraping&utm_content=php-scraper-readme-link)
+
 ## Table of Contents
 
 1. [Features](#features)
