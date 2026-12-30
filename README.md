@@ -166,7 +166,7 @@ Scrapes 10 URLs with controlled concurrency:
 php 03-async-scraping/async_pool.php
 ```
 
-**Benchmark results:**
+**Benchmark results** (measured for the article on its original demo store, before the examples moved to books.toscrape.com):
 - **Synchronous**: 4.1s
 - **Async (concurrency 10)**: 1.25s
 - **Speedup**: 3.3x faster
@@ -188,7 +188,7 @@ php 04-anti-bot/anti_bot_demo.php
 
 **Key concepts:**
 - `ProxyRotator` class with failure tracking
-- User-Agent rotation (5 current browsers)
+- User-Agent rotation (5 browser strings)
 - `RateLimiter` class for per-domain delays
 - Exponential backoff for 429 responses
 
@@ -255,7 +255,7 @@ Get your API key: [hasdata.com](https://hasdata.com/?utm_source=github&utm_mediu
 
 ### XPath vs CSS Selectors
 
-**Performance benchmark** (1,000 iterations):
+**Performance benchmark** (1,000 iterations, measured for the article on its original demo store):
 
 | Selector Type | Time | Performance |
 |--------------|------|-------------|
@@ -297,7 +297,7 @@ Real-world results from the article:
 | 10 URLs | Synchronous | 4.1s | 1x |
 | 10 URLs | Async (concurrency 10) | 1.25s | **3.3x** |
 | 1,000 queries | CSS Selectors | 3.865s | 1x |
-| 1,000 queries | XPath | 0.564s | **5.85x** |
+| 1,000 queries | XPath | 0.564s | **6.85x** |
 
 ## Disclaimer
 

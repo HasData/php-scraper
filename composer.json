@@ -12,13 +12,8 @@
         "symfony/panther": "^2.0",
         "dbrekelmans/bdi": "^1.0"
     },
-    "autoload": {
-        "psr-4": {
-            "HasData\\PhpScraping\\": "src/"
-        }
-    },
     "scripts": {
-        "test": "php -l **/*.php"
+        "lint": "find . -name '*.php' -not -path './vendor/*' -exec php -l {} \\;"
     },
     "config": {
         "optimize-autoloader": true,

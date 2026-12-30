@@ -18,12 +18,11 @@ $apiKey = 'YOUR-HASDATA-API-KEY';
 
 if ($apiKey === 'YOUR-HASDATA-API-KEY') {
     echo "⚠ Please set your HasData API key in the script\n";
-    echo "Get your key at: https://hasdata.com/\n";
+    echo "Get your key at: https://app.hasdata.com/sign-up\n";
     exit(1);
 }
 
 $client = new Client([
-    'verify' => false,
     'timeout' => 80,
     'connect_timeout' => 15,
 ]);
